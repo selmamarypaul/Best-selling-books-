@@ -21,7 +21,7 @@ After removing books that appeared in multiple years, about 350 unique books rem
 ## Results
 | Task | Best model | Result |
 |---|---|---|
-| Predict genre | Random Forest | 76% test accuracy, CV accuracy: [add your number] |
+| Predict genre | Random Forest | 76% test accuracy |
 | Predict rating | Linear Regression | R² ≈ 0.02 (no useful predictive power) |
 
 **Key findings**
